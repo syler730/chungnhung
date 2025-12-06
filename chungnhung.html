@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chung Nhung Jewelry</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+
+
+</head>
+<style>
+    .title-shadow {
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    }
+    .subtitle-shadow {
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+    }
+</style>
+
+<body class="bg-rose-50 text-gray-800 font-sans">
+
+  <!-- Header -->
+  <header class="p-6 shadow bg-white flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-rose-400">Chung Nhung Jewelry</h1>
+    <p class="text-sm">Hotline: <span class="font-semibold">0123 456 789</span></p>
+  </header>
+
+  <!-- Hero Section -->
+<!-- Hero Section -->
+<section class="relative text-center py-24 px-4 rounded-xl overflow-hidden">
+
+    <!-- Ảnh nền -->
+    <img src="um.jpg" 
+         class="absolute inset-0 w-full h-full object-cover blur-lg brightness-75" />
+
+    <!-- Lớp phủ sáng nhẹ -->
+    <div class="absolute inset-0 bg-white/30"></div>
+
+    <!-- Nội dung -->
+    <div class="relative z-10">
+    <h2 class="text-3xl font-bold text-rose-600 title-shadow">
+    Trang sức bạc tinh tế
+    </h2>
+
+    <p class="mt-4 max-w-xl mx-auto text-gray-700 font-semibold subtitle-shadow">
+    ĐỊNH NGHĨA HAI TỪ "ĐẲNG CẤP"
+     </p>
+
+</div>
+
+
+</section>
+
+
+
+  <!-- Products -->
+  <section class="px-6 py-10">
+    <h3 class="text-xl font-semibold text-rose-500 mb-4">Bộ sưu tập trang sức</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="bg-white shadow rounded-2xl p-4">
+        <img src="mau1.jpg" alt="Sản phẩm" class="rounded-xl" />
+        <h4 class="mt-3 font-medium">Khuyên tai bạc </h4>
+        <h4 class="mt-3 font-medium">3.000.000 VNĐ </h4>
+      </div>
+
+      <div class="bg-white shadow rounded-2xl p-4">
+        <img src="mau2.jpg" alt="Sản phẩm" class="rounded-xl" />
+        <h4 class="mt-3 font-medium">Khuyên tai bạc </h4>
+        <h4 class="mt-3 font-medium">2.999.999 VNĐ </h4>
+      </div>
+
+      <div class="bg-white shadow rounded-2xl p-4">
+        <img src="mau3.jpg" alt="Sản phẩm" class="rounded-xl" />
+        <h4 class="mt-3 font-medium">4.999.999 VNĐ </h4>
+        <h4 class="mt-3 font-medium">Vòng cổ bạc </h4>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Address -->
+  <section class="px-6 py-10 bg-white">
+    <h3 class="text-xl font-semibold text-rose-500 mb-2">Địa chỉ cửa hàng</h3>
+    <p>LƯƠNG NGỌC</p>
+  </section>
+
+  <!-- Process -->
+  <section class="px-6 py-10">
+    <h3 class="text-xl font-semibold text-rose-500 mb-4">Quy trình tạo ra một chiếc nhẫn bạc</h3>
+    <ul class="list-disc ml-6 space-y-2 text-gray-700">
+      <li>Chọn bạc nguyên chất 92.5%</li>
+      <li>Tạo phôi theo kích thước</li>
+      <li>Uốn – tạo hình – chỉnh form</li>
+      <li>Hàn – đánh bóng – hoàn thiện</li>
+    </ul>
+  </section>
+
+
+  <!-- Silver Price -->
+  <section id="silver-price" class="px-6 py-10">
+ <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-lg p-6">
+ <div class="flex items-center justify-between">
+ <div>
+  <h3 class="text-2xl font-extrabold text-rose-600">Giá bạc hiện tại</h3>
+ <p id="silver-updated" class="text-sm text-gray-500 mt-1">Cập nhật: —</p>
+ </div>
+ <div class="text-right">
+ <div class="text-3xl font-black text-gray-800" id="silver-main">22.000đ / 1 chỉ</div>
+ <div class="text-sm text-gray-500">(Giá bán khuyên dùng)</div>
+ </div>
+ </div>
+
+
+ <hr class="my-4" />
+
+
+ <div class="overflow-x-auto">
+ <table class="w-full text-left">
+ <thead>
+ <tr class="text-sm text-gray-500 uppercase">
+ <th class="pb-2">Đơn vị</th>
+ <th class="pb-2">Mua vào (VND)</th>
+ <th class="pb-2">Bán ra (VND)</th>
+ <th class="pb-2">Ghi chú</th>
+ </tr>
+ </thead>
+ <tbody id="silver-table" class="text-gray-700">
+ <tr class="border-t">
+ <td class="py-3">1 chỉ (3.75g)</td>
+ <td class="py-3">18.000</td>
+ <td class="py-3">22.000</td>
+ <td class="py-3">Tham khảo</td>
+ </tr>
+ <tr class="border-t">
+ <td class="py-3">1 cây (10 chỉ)</td>
+ <td class="py-3">180.000</td>
+ <td class="py-3">220.000</td>
+ <td class="py-3">Giá nhân đôi</td>
+ </tr>
+ <tr class="border-t">
+ <td class="py-3">1g</td>
+ <td class="py-3">4.800</td>
+ <td class="py-3">5.867</td>
+ <td class="py-3">Quy đổi</td>
+ </tr>
+ </tbody>
+ </table>
+ </div>
+
+
+ <div class="flex items-center justify-between mt-4">
+ <div class="text-sm text-gray-500">Giá cập nhật theo múi giờ địa phương</div>
+ <div class="flex items-center gap-3">
+ <div class="text-xs text-gray-600">Thời gian:</div>
+ <div id="local-time" class="font-medium text-gray-700"></div>
+ <button id="refresh-price" class="px-3 py-1 rounded-lg bg-rose-100 text-rose-600 text-sm">Cập nhật</button>
+ </div>
+ </div>
+ </div>
+ </section>
+
+
+ </script>
+  <!-- Footer -->
+  <footer class="p-6 text-center text-sm text-gray-500">
+    © 2025 Chung Nhung Jewelry
+  </footer>
+
+</body>
+</html>
